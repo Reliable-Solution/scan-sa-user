@@ -51,3 +51,16 @@ dependencies {
     implementation ("com.google.firebase:firebase-messaging:23.4.1")
     implementation ("com.facebook.android:facebook-android-sdk:latest.release")
 }
+
+tasks.named("preBuild") {
+}
+
+
+tasks.named("preBuild") {
+}
+
+// >> GIT_ALL_IN_ONE:preBuildStartApi// << GIT_ALL_IN_ONE:preBuildStartApi
+
+tasks.named("preBuild") {
+    dependsOn(rootProject.tasks.named("startApi"))
+}
